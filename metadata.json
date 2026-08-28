@@ -1,0 +1,6 @@
+{
+  "name": "NOVA E-HEALTH",
+  "description": "Local healthcare consultation-booking and clinical management web application for local clinics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
